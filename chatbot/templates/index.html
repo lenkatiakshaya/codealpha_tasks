@@ -1,0 +1,107 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareBot - Hospital Assistant</title>
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="app-container">
+
+    <aside class="sidebar">
+        <div class="brand">
+            <span class="brand-icon">✚</span>
+            <span>CareBot</span>
+        </div>
+
+        <button class="new-chat" onclick="newChat()">
+            + New Chat
+        </button>
+
+        <div class="sidebar-info">
+            <h4>Hospital Assistant</h4>
+            <p>Ask questions about appointments, doctors, services and more.</p>
+        </div>
+
+        <div class="sidebar-bottom">
+            <span>● Online Assistant</span>
+            <small>Hospital FAQ Support</small>
+        </div>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h3>Hospital Support</h3>
+                <p>Your healthcare information assistant</p>
+            </div>
+            <div class="status">● Online</div>
+        </header>
+
+        <section class="chat-area" id="chatArea">
+
+            <div class="welcome" id="welcome">
+                <div class="welcome-icon">✚</div>
+                <h1>Hello! Welcome to CareBot</h1>
+                <p>
+                    I'm your hospital FAQ assistant.
+                    How can I help you today?
+                </p>
+
+                <div class="suggestions">
+                    <button onclick="sendSuggestion('How can I book an appointment?')">
+                        📅 Book an appointment
+                    </button>
+
+                    <button onclick="sendSuggestion('What are the hospital working hours?')">
+                        🕒 Hospital timings
+                    </button>
+
+                    <button onclick="sendSuggestion('What facilities are available?')">
+                        🏥 Hospital facilities
+                    </button>
+
+                    <button onclick="sendSuggestion('How can I find a doctor?')">
+                        👨‍⚕️ Find a doctor
+                    </button>
+                </div>
+            </div>
+
+            <div id="messages"></div>
+
+        </section>
+
+        <footer class="input-section">
+            <div class="input-box">
+                <input
+                    type="text"
+                    id="userInput"
+                    placeholder="Ask anything about the hospital..."
+                    maxlength="500"
+                    autocomplete="off"
+                >
+                <button id="sendButton" onclick="sendMessage()">
+                    ➤
+                </button>
+            </div>
+
+            <p class="disclaimer">
+                CareBot provides general hospital information only.
+                It does not provide medical diagnosis or treatment.
+                For emergencies, contact emergency services.
+            </p>
+        </footer>
+
+    </main>
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

@@ -1,0 +1,87 @@
+
+[
+  {
+    "category": "Appointments",
+    "questions": [
+      "How can I book an appointment?",
+      "How do I schedule a doctor visit?",
+      "Can I book a consultation online?"
+    ],
+    "answer": "You can book an appointment through the hospital reception or the hospital's official appointment portal. Please confirm availability before visiting."
+  },
+  {
+    "category": "Hospital Timings",
+    "questions": [
+      "What are the hospital working hours?",
+      "When does the hospital open?",
+      "What time does the hospital close?"
+    ],
+    "answer": "The hospital's general outpatient timings are 9 AM to 6 PM. Please confirm the timings with reception because individual departments may differ."
+  },
+  {
+    "category": "Doctors",
+    "questions": [
+
+  "How can I find a doctor?",
+  "Which doctors are available?",
+  "How do I know about specialists?",
+  "I need to consult a doctor",
+  "I want to meet a doctor",
+  "Where can I find a specialist?",
+  "Do you have a heart specialist?",
+  "Is a cardiologist available?",
+  "I need to see a heart doctor",
+  "Which department treats heart problems?",
+  "Do you have a skin specialist?",
+  "Is a dermatologist available?",
+  "Do you have a children's doctor?",
+  "Is a pediatrician available?"
+]    ,
+    "answer": "You can contact the hospital reception to get information about available doctors, their specializations and consultation schedules."
+  },
+  {
+    "category": "Emergency",
+    "questions": [
+      "Does the hospital provide emergency services?",
+      "Where can I get emergency treatment?",
+      "Is emergency care available?"
+    ],
+    "answer": "For a medical emergency, contact your local emergency service immediately or visit the nearest emergency department. In India, you can call 112 for emergency assistance. Do not wait for a chatbot response."
+  },
+  {
+    "category": "Billing",
+    "questions": [
+      "What payment methods are accepted?",
+      "How can I pay my hospital bill?",
+      "Can I pay using UPI or a card?"
+    ],
+    "answer": "Please contact the billing department to confirm accepted payment methods, including cash, cards and UPI."
+  },
+  {
+    "category": "Admission",
+    "questions": [
+      "How can I get admitted to the hospital?",
+      "What is the admission process?",
+      "What documents are required for admission?"
+    ],
+    "answer": "For admission, contact the hospital reception or admission desk. Carry available identification, medical records and insurance documents, if applicable."
+  },
+  {
+    "category": "Insurance",
+    "questions": [
+      "Does the hospital accept health insurance?",
+      "Can I use my insurance?",
+      "Is cashless treatment available?"
+    ],
+    "answer": "Please contact the hospital insurance desk to verify your insurance provider, policy coverage and cashless treatment eligibility."
+  },
+  {
+    "category": "Facilities",
+    "questions": [
+      "What facilities are available?",
+      "Does the hospital have a laboratory?",
+      "Are diagnostic services available?"
+    ],
+    "answer": "Please contact the hospital reception for information about available facilities, laboratory services, diagnostic tests and other departments."
+  }
+]
